@@ -1,0 +1,52 @@
+/* Modern Podcast — sleek, accessible, responsive */
+:root {
+  --bg: #0e0f12;
+  --bg-elev: #15171c;
+  --text: #eaeef6;
+  --muted: #aeb6c5;
+  --brand: #7c5cff;
+  --brand-2: #22d3ee;
+  --accent: #ff6b6b;
+  --radius: 12px;
+  --shadow: 0 10px 30px rgba(0,0,0,0.35);
+  --maxw: 1100px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", sans-serif; background: var(--bg); color: var(--text); }
+
+.skip-link { position: absolute; left: -999px; top: -999px; }
+.skip-link:focus { left: 16px; top: 16px; background: var(--brand); color: #fff; padding: 8px 12px; border-radius: 6px; }
+
+.site-header { display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; position: sticky; top: 0; backdrop-filter: saturate(120%) blur(8px); background: color-mix(in oklab, var(--bg) 85%, transparent); border-bottom: 1px solid #23252b; }
+.brand { display: inline-flex; gap: 10px; align-items: center; text-decoration: none; color: var(--text); font-weight: 700; }
+.brand img { width: 28px; height: 28px; }
+nav ul { list-style: none; display: flex; gap: 18px; margin: 0; padding: 0; }
+nav a { color: var(--text); text-decoration: none; padding: 8px 12px; border-radius: 8px; }
+nav a:hover, nav a[aria-current="page"] { background: var(--bg-elev); }
+
+main { max-width: var(--maxw); margin: 0 auto; padding: 28px 24px; }
+.site-footer { max-width: var(--maxw); margin: 0 auto; padding: 24px; color: var(--muted); border-top: 1px solid #23252b; }
+
+.hero { background: linear-gradient(135deg, color-mix(in oklab, var(--brand) 70%, transparent), color-mix(in oklab, var(--brand-2) 70%, transparent)); padding: 48px 28px; border-radius: var(--radius); box-shadow: var(--shadow); }
+.hero h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 8px; }
+.hero p { margin: 0; color: #eef; }
+
+h1, h2 { letter-spacing: 0.2px; }
+.muted { color: var(--muted); }
+
+.card { background: var(--bg-elev); border: 1px solid #23252b; border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.cover { width: 100%; height: auto; border-radius: 10px; border: 1px solid #23252b; }
+
+.button { display: inline-block; background: var(--brand); color: #fff; text-decoration: none; padding: 10px 14px; border-radius: 10px; box-shadow: var(--shadow); }
+.button:hover { background: color-mix(in oklab, var(--brand) 80%, #fff 20%); }
+.more { margin-top: 16px; }
+
+.episode-detail header { margin-bottom: 12px; }
+.audio { background: var(--bg-elev); border-radius: var(--radius); padding: 12px; border: 1px solid #23252b; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto; }
+}

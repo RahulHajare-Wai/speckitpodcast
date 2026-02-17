@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modern Podcast</title>
+  <meta name="description" content="A sleek, modern podcast with featured episodes and insights.">
+  <link rel="preload" href="/styles/styles.css" as="style">
+  <link rel="stylesheet" href="/styles/styles.css">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <meta property="og:title" content="Modern Podcast">
+  <meta property="og:description" content="Discover episodes, insights, and the featured show.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="/">
+  <meta property="og:image" content="/assets/cover-20.svg">
+  <link rel="canonical" href="/">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/">
+      <img src="/assets/logo.svg" alt="Modern Podcast logo" aria-hidden="true">
+      <span>Modern Podcast</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="/episodes.html">Episodes</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h1>Listen Smarter</h1>
+      <p>Insights, stories, and practical tips for creators and listeners.</p>
+    </section>
+
+    <section class="featured" aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Featured Episode</h2>
+      <div id="featured-episode" class="card">Loading featured episode…</div>
+    </section>
+
+    <section class="latest" aria-labelledby="latest-heading">
+      <h2 id="latest-heading">Latest Episodes</h2>
+      <div id="latest-list" class="grid">Loading episodes…</div>
+      <p class="more"><a href="/episodes.html" class="button">Browse all episodes</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; 2026 Modern Podcast</small>
+  </footer>
+
+  <script src="/scripts/main.js" defer></script>
+</body>
+</html>
